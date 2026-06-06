@@ -6,7 +6,7 @@ Main functions:
         and passes them to the language model, allowing the
         interaction
     markdown_messages: applies scan_messages to file
-    remove_messages: removes message content from metadata
+    markdown_clear_messages: removes message content from metadata
 """
 
 from _collections_abc import dict_keys
