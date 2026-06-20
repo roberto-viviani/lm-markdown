@@ -21,7 +21,7 @@ The application may be configured by editing the settings in `Config.toml`. The 
 - major.provider_params: other parameters set for the model (model-dependent)
 
 - aux: the auxiliary language model used, for example to classify text. This model should have low latency.
-    - model: the provier and the model name, e.g. "Mistral/mistral-small-latest"
+    - model: the provider and the model name, e.g. "Mistral/mistral-small-latest"
     - temperature: temperature (defaults to 0.7)
     - max_retries: number of connection attempts when using model (default to 2)
 
